@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Contato - Carlos Eduardo Lima</title>
+<link rel="stylesheet" href="estilo.css">
+<script src="script.js" defer></script></head>
+<body>
+<header class="topo">
+  <h1>Portfólio de Carlos Eduardo Lima</h1>
+  <nav><ul class="menu">
+    <li><a href="index.html">Início</a></li>
+    <li><a href="sobre.html">Sobre mim</a></li>
+    <li><a href="formacao.html">Formação</a></li>
+    <li><a href="projetos.html">Portfólio</a></li>
+    <li><a href="contato.html" aria-current="page">Contato</a></li>
+  </ul></nav>
+</header>
+<main>
+  <h2>Contato</h2>
+  <form id="form-contato" class="form" novalidate>
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" name="nome" required>
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" name="email" required placeholder="eduardomatos.13@hotmail.com">
+    <label for="mensagem">Mensagem:</label>
+    <textarea id="mensagem" name="mensagem" required></textarea>
+    <button type="submit">Enviar</button>
+    <button type="reset">Limpar</button>
+    <p id="feedback" class="feedback" hidden></p>
+  </form>
+</main>
+<footer class="rodape"><small>GitHub: <a href="https://github.com/cdnedu">cdnedu</a></small></footer>
+</body></html>
